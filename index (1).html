@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#a67659"><title>Yitzi Handyman</title>
+<style>
+:root{--brown:#a67659;--beige:#c5b19e;--ink:#302820;--muted:#74685e;--paper:#fbf8f4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
+header{background:#fff;border-bottom:1px solid #eadfd5;position:sticky;top:0}
+.nav{max-width:950px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:1.25rem;font-weight:800;color:var(--brown)}.language{display:flex;align-items:center;gap:8px}
+select{font:inherit;border:1px solid var(--beige);border-radius:9px;padding:9px;background:#fff;color:var(--ink)}
+main{max-width:850px;margin:auto;padding:42px 20px 55px}
+.hero{background:linear-gradient(135deg,#fff,#f0e6dc);border:1px solid #e8d9cc;border-radius:22px;padding:clamp(28px,6vw,55px);text-align:center}
+.eyebrow{color:var(--brown);font-weight:bold;text-transform:uppercase;letter-spacing:1.5px;font-size:.8rem}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.1;margin:12px 0}
+.intro{max-width:620px;margin:0 auto 24px;color:var(--muted);font-size:1.1rem}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;justify-content:center;align-items:center;text-decoration:none;padding:12px 20px;border-radius:11px;font-weight:bold}
+.primary{background:var(--brown);color:#fff}.secondary{background:#fff;color:var(--brown);border:1px solid var(--beige)}
+.contact{margin-top:25px;background:#fff;border:1px solid #eadfd5;border-radius:17px;padding:clamp(22px,4vw,32px)}
+h2{color:var(--brown);margin:0 0 15px}.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.contact-item{background:var(--paper);padding:17px;border-radius:12px;overflow-wrap:anywhere}
+.contact-item strong{display:block;color:var(--muted);font-size:.85rem}
+.contact-item a{color:var(--ink);font-size:1.08rem;font-weight:bold;text-decoration:none}
+footer{text-align:center;color:var(--muted);padding:25px 15px;font-size:.9rem}
+body[dir=rtl] .hero,body[dir=rtl] .contact{text-align:right}body[dir=rtl] .actions{direction:rtl}
+@media(max-width:560px){.contact-grid{grid-template-columns:1fr}main{padding:24px 13px 40px}.nav{padding:12px 14px}.brand{font-size:1.05rem}}
+</style></head>
+<body>
+<header><div class="nav"><div class="brand">Yitzi Handyman</div><div class="language"><label for="language" id="languageLabel">Language</label><select id="language" aria-label="Choose language"><option value="en">English</option><option value="yi">ייִדיש</option><option value="ru">Русский</option><option value="he">עברית</option></select></div></div></header>
+<main>
+<section class="hero"><div class="eyebrow" data-t="eyebrow">Home repairs &amp; installation</div><h1>Yitzi Handyman</h1>
+<p class="intro" data-t="intro">Practical help with household repairs, installations, and the little fixes that make a home work better.</p>
+<div class="actions"><a class="btn primary" href="tel:+13472327777" data-t="call">Call Now</a><a class="btn secondary" href="mailto:Itzik63@gmail.com" data-t="email">Email Us</a></div></section>
+<section class="contact"><h2 data-t="contactHeading">Get in touch</h2>
+<div class="contact-grid"><div class="contact-item"><strong data-t="phoneLabel">Phone</strong><a href="tel:+13472327777">347-232-7777</a></div>
+<div class="contact-item"><strong data-t="emailLabel">Email</strong><a href="mailto:Itzik63@gmail.com">Itzik63@gmail.com</a></div></div>
+<div class="actions" style="margin-top:20px"><a class="btn primary" href="tel:+13472327777" data-t="call">Call Now</a><a class="btn secondary" href="mailto:Itzik63@gmail.com" data-t="email">Email Us</a></div></section>
+</main><footer data-t="footer">Yitzi Handyman · Home repairs and installation</footer>
+<script>
+const translations={
+en:{dir:"ltr",eyebrow:"Home repairs & installation",intro:"Practical help with household repairs, installations, and the little fixes that make a home work better.",call:"Call Now",email:"Email Us",contactHeading:"Get in touch",phoneLabel:"Phone",emailLabel:"Email",footer:"Yitzi Handyman · Home repairs and installation"},
+yi:{dir:"rtl",eyebrow:"היים־רעפּאַראַטורן און אינסטאַלאַציע",intro:"הילף מיט היים־רעפּאַראַטורן, אינסטאַלאַציעס און קליינע פֿאַרריכטונגען וואָס מאַכן דאָס לעבן אין שטוב גרינגער.",call:"רופֿט אָן",email:"שיקט אַן אימעיל",contactHeading:"קומט אין קאָנטאַקט",phoneLabel:"טעלעפֿאָן",emailLabel:"אימעיל",footer:"Yitzi Handyman · היים־רעפּאַראַטורן און אינסטאַלאַציע"},
+ru:{dir:"ltr",eyebrow:"Домашний ремонт и установка",intro:"Помощь с домашним ремонтом, установкой оборудования и небольшими работами по дому.",call:"Позвонить",email:"Написать по email",contactHeading:"Связаться с нами",phoneLabel:"Телефон",emailLabel:"Электронная почта",footer:"Yitzi Handyman · Домашний ремонт и установка"},
+he:{dir:"rtl",eyebrow:"תיקונים והתקנות לבית",intro:"עזרה בתיקונים לבית, בהתקנות ובתיקונים קטנים שעוזרים לבית לפעול בצורה טובה יותר.",call:"התקשרו עכשיו",email:"שלחו אימייל",contactHeading:"צרו קשר",phoneLabel:"טלפון",emailLabel:"דוא״ל",footer:"Yitzi Handyman · תיקונים והתקנות לבית"}
+};
+function setLanguage(code){const t=translations[code]||translations.en;document.documentElement.lang=code;document.documentElement.dir=t.dir;document.body.dir=t.dir;document.querySelectorAll("[data-t]").forEach(el=>{const key=el.dataset.t;if(t[key]!==undefined)el.textContent=t[key];});}
+document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));setLanguage("en");
+</script></body></html>
